@@ -98,7 +98,12 @@ A web development project based around a barber shop business.
 ## 📈 My GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YoichiDev-tech&theme=tokyo-night&hide_border=true" alt="GitHub activity graph" />
+  <a href="https://github.com/YoichiDev-tech">
+    <img
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=YoichiDev-tech&theme=tokyo-night&hide_border=true"
+      alt="GitHub Activity Graph"
+    />
+  </a>
 </p>
 
 ---
