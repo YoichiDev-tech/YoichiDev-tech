@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Yoichi
+# 👋 Hey, I'm Francesco but I go by Yoichi
 
 ### Developer in Progress | Building Projects | Learning by Doing
 
