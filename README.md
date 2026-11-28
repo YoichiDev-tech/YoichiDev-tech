@@ -33,7 +33,7 @@ Currently following a full-stack development learning path, I focus on building 
 ### Currently Learning & Working With
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,git,github,vscode, canva&theme=dark" alt="Current technologies" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,git,github,vscode,canva&theme=dark" alt="Current technologies" />
 </p>
 
 ### Technologies on My Roadmap
