@@ -1,14 +1,8 @@
 # 👋 Hey, I'm Francesco — but I go by Yoichi
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Learning+Full-Stack+Development;Turning+Ideas+Into+Code;Building+Real-World+Projects;Always+Learning.+Always+Building" alt="Typing animation" />
-</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Full-Stack+Development;Building+Projects+Through+Practice;Exploring+Software+and+Automation;Build.+Learn.+Improve.+Repeat](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Full-Stack+Development;Building+Projects+Through+Practice;Exploring+Software+and+Automation;Build.+Learn.+Improve.+Repeat)." alt="Typing animation" /> \</p>
 
-<p align="center">
-  <a href="https://github.com/YoichiDev-tech">
-    <img src="https://img.shields.io/badge/GitHub-YoichiDev--tech-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
-  </a>
-</p>
+\<p align="center">   \<a href="[https://github.com/YoichiDev-tech](https://github.com/YoichiDev-tech)">     \<img src="[https://img.shields.io/badge/GitHub-YoichiDev--tech-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-YoichiDev--tech-181717?style=for-the-badge\&logo=github)" alt="GitHub profile" />   \</a> \</p>
 
 ---
 
@@ -16,59 +10,70 @@
 
 I'm Francesco, also known as **Yoichi**.
 
-I'm focused on becoming a Full-Stack Developer, learning by building projects, experimenting with new technologies, and solving problems along the way.
+I'm a developer focused on building practical software, exploring full-stack development, and turning ideas into working projects.
 
-I believe in learning through practice: understanding how things work, making mistakes, debugging, and improving with every project.
+My approach is learning by building: understanding the technologies, experimenting with different approaches, solving problems, and continuously improving what I create.
 
-- 💻 Currently following a Full-Stack Web Development learning path.
-- 🌱 Working on strengthening my JavaScript and web development fundamentals.
-- 🛠️ Building personal projects to turn theory into practical experience.
-- 🎯 Interested in software development, automation, and building useful products.
-- 🚀 Always looking for opportunities to learn, experiment, and improve.
+I'm particularly interested in backend development, automation, SaaS products, and the engineering behind useful software.
+
+- 💻 Developing my full-stack knowledge through structured learning and practical projects.
+- 🛠️ Building personal projects to apply concepts and explore different technologies.
+- 🧠 Interested in software architecture, backend systems, and automation.
+- 🚀 Focused on improving my development skills through hands-on experience.
 
 ---
 
-## ⚡ Tech Stack
+## ⚡ Technologies & Tools
 
-**Currently learning and working with:**
+### Currently Learning & Working With
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,git,github,vscode" alt="HTML, CSS, Bootstrap, JavaScript, Git, GitHub and VS Code" />
-</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,js,git,github,vscode](https://skillicons.dev/icons?i=html,css,bootstrap,js,git,github,vscode)" alt="HTML, CSS, Bootstrap, JavaScript, Git, GitHub and VS Code" /> \</p>
 
-**Exploring and building with:**
+Currently focusing on strengthening my JavaScript knowledge and developing a solid foundation in frontend and web development.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,ts,nodejs,express,postgresql" alt="React, TypeScript, Node.js, Express and PostgreSQL" />
-</p>
+### Previously Worked With
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,ts,nodejs,express](https://skillicons.dev/icons?i=react,ts,nodejs,express)" alt="React, TypeScript, Node.js and Express" />
+\</p>
+
+I've previously worked with React, TypeScript, Node.js and Express through development projects and practical experimentation. I continue to build on that experience as I deepen my understanding of full-stack development.
+
+### Technologies on My Roadmap
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgresql,python,docker](https://skillicons.dev/icons?i=postgresql,python,docker)" alt="PostgreSQL, Python and Docker" />
+\</p>
+
+Technologies I intend to explore further as I progress towards building and maintaining more complete applications and backend systems.
 
 ---
 
 ## 🚀 Featured Projects
 
-A selection of projects I'm working on and using to develop my skills.
+A selection of personal projects and development work.
 
 ### 🌊 PrismWave Studio
 
-A project focused on building digital experiences and exploring the development of practical solutions.
+A project exploring digital solutions, web development, and the foundations of building a software-focused business.
 
 [View Repository](https://github.com/YoichiDev-tech/PrismWave-Studio)
 
 ### 💼 Recruitment Portfolio
 
-A portfolio project focused on presenting professional information and exploring modern web development.
+A project focused on professional presentation and building a clean, functional web experience.
 
 [View Repository](https://github.com/YoichiDev-tech/recruitment-portfolio)
 
 ### 🧾 Invoice Generator
 
-A personal project focused on simplifying invoice creation and improving everyday workflows.
+A personal tool focused on simplifying invoice creation and improving everyday workflows.
 
 [View Repository](https://github.com/YoichiDev-tech/invoice-generator)
 
 ### 💈 Barber Shop
 
-A web development project exploring the design and implementation of a website for a local business.
+A web development project exploring website design and implementation for a local business.
 
 [View Repository](https://github.com/YoichiDev-tech/barber-shop)
 
@@ -76,55 +81,58 @@ A web development project exploring the design and implementation of a website f
 
 ## 📚 My Development Path
 
-I'm documenting my learning journey, progress, and projects as I work towards becoming a Full-Stack Developer.
+I document my learning progress, technical exploration, and practical development work.
 
-[![Full-Stack Development Path](https://img.shields.io/badge/Explore-My_Development_Path-00D9FF?style=for-the-badge&logo=github)](https://github.com/YoichiDev-tech/Full-Stack-Web-Development-Path)
+My goal is to build a strong understanding of the technologies and engineering principles behind complete software applications.
+
+
 
 ---
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=YoichiDev-tech&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YoichiDev-tech&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-</p>
+\<p align="center">
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=YoichiDev-tech&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YoichiDev-tech\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub statistics" />
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YoichiDev-tech&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YoichiDev-tech\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used languages" />
+\</p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YoichiDev-tech&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=YoichiDev-tech&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YoichiDev-tech\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak" />
+\</p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YoichiDev-tech&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=YoichiDev-tech&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=YoichiDev-tech\&theme=tokyo-night\&hide_border=true)" alt="GitHub contribution activity graph" />
+\</p>
 
 ---
 
 ## 🎯 Goals
 
-- Strengthen my JavaScript knowledge and problem-solving skills.
-- Develop a solid understanding of frontend and backend development.
-- Build and improve real-world projects.
-- Learn how to design, develop, and maintain complete applications.
-- Keep experimenting with technologies and tools that make development better.
+- Strengthen my JavaScript and problem-solving skills.
+- Deepen my understanding of frontend and backend development.
+- Build complete applications and practical software solutions.
+- Improve my knowledge of databases, APIs, and software architecture.
+- Explore automation and AI-assisted development.
+- Turn ideas into projects that solve real problems.
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always open to connecting with other developers, sharing ideas, and learning from different experiences.
+I'm always interested in connecting with developers, exchanging ideas, and learning from different perspectives.
 
-<p>
-  <a href="https://github.com/YoichiDev-tech">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+\<p>
+&#x20; \<a href="[https://github.com/YoichiDev-tech](https://github.com/YoichiDev-tech)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
+&#x20; \</a>
+\</p>
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YoichiDev-tech&style=flat-square&color=00D9FF" alt="Profile views" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=YoichiDev-tech&style=flat-square&color=00D9FF](https://komarev.com/ghpvc/?username=YoichiDev-tech\&style=flat-square\&color=00D9FF)" alt="Profile views" />
+\</p>
 
-<p align="center">
-  <i>"Stay curious. Keep building. Never stop improving."</i>
-</p>
+\<p align="center">
+&#x20; \<i>Build. Learn. Improve. Repeat.\</i>
+\</p>
