@@ -110,7 +110,7 @@ My goal is to build a strong understanding of the technologies and engineering p
 </p>
 
 <p align="center">
-  <img src=![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YoichiDev-tech&theme=tokyo-night&hide_border=true) />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YoichiDev-tech&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
 </p>
 
 ---
