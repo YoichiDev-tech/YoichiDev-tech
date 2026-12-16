@@ -35,7 +35,7 @@ I'm particularly interested in backend development, automation, SaaS products, a
 ### Currently Learning & Working With
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,git,github,vscode" alt="HTML, CSS, Bootstrap, JavaScript, Git, GitHub and VS Code" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,git,github,vscode" alt="HTML, CSS, Bootstrap, JavaScript, Git, GitHub and VS Code, nodejs,express" />
 </p>
 
 Currently focusing on strengthening my JavaScript knowledge and developing a solid foundation in frontend and web development.
