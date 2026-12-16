@@ -97,6 +97,29 @@ My goal is to build a strong understanding of the technologies and engineering p
 
 ---
 
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=YoichiDev-tech&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Yoichi's GitHub statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YoichiDev-tech&layout=compact&theme=tokyonight&hide_border=true" alt="Yoichi's most used programming languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YoichiDev-tech&theme=tokyonight&hide_border=true" alt="Yoichi's GitHub contribution streak" />
+</p>
+
+---
+
+## 📈 My GitHub Activity
+
+<p align="center">
+  <a href="https://github.com/YoichiDev-tech">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=YoichiDev-tech&theme=tokyo-night&hide_border=true" alt="Yoichi's GitHub contribution activity graph" />
+  </a>
+</p>
+
+---
+
 ## 🎯 Goals
 
 - Strengthen my JavaScript and problem-solving skills.
@@ -113,10 +136,14 @@ My goal is to build a strong understanding of the technologies and engineering p
 
 I'm always interested in connecting with developers, exchanging ideas, collaborating on projects, and learning from different perspectives.
 
-<p>
+<p align="center">
   <a href="https://github.com/YoichiDev-tech">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YoichiDev-tech&style=flat-square&color=00D9FF" alt="Profile views" />
 </p>
 
 ---
